@@ -1,0 +1,21 @@
+{
+  "label": "depan",
+  "video": "coba_044431.avi",
+  "t0": 14.5,
+  "t1": 16.8,
+  "frames_processed": 35,
+  "f_px": 510.7332166515027,
+  "baseline_mm": 104.56681401634323,
+  "person_height_cm": 145.75809757281462,
+  "person_height_std_cm": 3.7171890484529095,
+  "person_frames": 16,
+  "person_distance_cm": 356.0383056640625,
+  "person_distance_std_cm": 20.283749331018733,
+  "object_width_cm": null,
+  "object_width_std_cm": null,
+  "object_height_cm": null,
+  "object_height_std_cm": null,
+  "object_distance_cm": null,
+  "object_distance_std_cm": null,
+  "object_frames": 0
+}

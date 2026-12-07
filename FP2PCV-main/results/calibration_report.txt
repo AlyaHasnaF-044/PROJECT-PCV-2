@@ -1,0 +1,55 @@
+=== HASIL KALIBRASI STEREO ===
+Jumlah pasangan foto dipakai : 25
+Resolusi tiap kamera         : 640 x 480
+Chessboard                   : (9, 6) inner corner, kotak 25.0 mm
+
+RMS reprojection error kiri  : 0.2098 px
+RMS reprojection error kanan : 0.2139 px
+RMS stereo calibration       : 0.2858 px
+
+K kiri (camera matrix):
+[[510.0417   0.     336.8729]
+ [  0.     509.3698 241.3578]
+ [  0.       0.       1.    ]]
+Distorsi kiri  (k1 k2 p1 p2 k3): [ 0.037   0.1918  0.0033  0.0084 -0.4497]
+K kanan (camera matrix):
+[[513.4746   0.     342.6253]
+ [  0.     512.0966 245.7538]
+ [  0.       0.       1.    ]]
+Distorsi kanan (k1 k2 p1 p2 k3): [ 0.0468  0.121   0.0052  0.012  -0.2543]
+
+R (rotasi kamera kanan relatif kiri):
+[[ 0.9998  0.0105 -0.0178]
+ [-0.0109  0.9996 -0.0245]
+ [ 0.0175  0.0247  0.9995]]
+T (translasi, mm): [-104.5302    1.0453    2.5614]
+Baseline |T|                 : 104.57 mm
+Focal length setelah rectify : 510.73 px
+FOV horizontal / vertikal    : 64.2 / 50.5 derajat
+
+Error per foto (kiri / kanan, px):
+  left_000.png         0.262 / 0.262
+  left_001.png         0.308 / 0.278
+  left_002.png         0.185 / 0.276
+  left_003.png         0.202 / 0.181
+  left_004.png         0.227 / 0.224
+  left_005.png         0.159 / 0.209
+  left_006.png         0.213 / 0.260
+  left_007.png         0.248 / 0.200
+  left_008.png         0.233 / 0.238
+  left_009.png         0.211 / 0.215
+  left_010.png         0.174 / 0.192
+  left_011.png         0.227 / 0.255
+  left_012.png         0.190 / 0.189
+  left_013.png         0.170 / 0.202
+  left_014.png         0.202 / 0.205
+  left_015.png         0.222 / 0.201
+  left_016.png         0.117 / 0.121
+  left_017.png         0.096 / 0.102
+  left_018.png         0.308 / 0.258
+  left_019.png         0.264 / 0.288
+  left_020.png         0.141 / 0.134
+  left_021.png         0.231 / 0.211
+  left_022.png         0.109 / 0.126
+  left_023.png         0.147 / 0.104
+  left_024.png         0.221 / 0.245

@@ -1,0 +1,21 @@
+{
+  "label": "samping",
+  "video": "coba_044431.avi",
+  "t0": 22.0,
+  "t1": 23.7,
+  "frames_processed": 26,
+  "f_px": 510.7332166515027,
+  "baseline_mm": 104.56681401634323,
+  "person_height_cm": null,
+  "person_height_std_cm": null,
+  "person_frames": 0,
+  "person_distance_cm": 240.701953125,
+  "person_distance_std_cm": 0.984986482631093,
+  "object_width_cm": 18.20550599151183,
+  "object_width_std_cm": 0.5235094065905372,
+  "object_height_cm": 14.875047556187411,
+  "object_height_std_cm": 2.050693325013509,
+  "object_distance_cm": 214.6964599609375,
+  "object_distance_std_cm": 0.39617981146090264,
+  "object_frames": 24
+}

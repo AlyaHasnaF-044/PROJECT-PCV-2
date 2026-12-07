@@ -1,0 +1,5 @@
+=== CEK RECTIFICATION (|y_kiri - y_kanan| corner chessboard) ===
+Jumlah pasangan dicek : 25  (1350 titik)
+SEBELUM rectification: rata-rata 7.712 px, maksimum 11.125 px
+SESUDAH rectification: rata-rata 0.243 px, maksimum 5.158 px
+Frame video #452 disimpan ke results/rectify_video_frame.png

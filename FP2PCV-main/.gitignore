@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+# Video mentah biasanya > 100 MB -> upload ke Google Drive / YouTube, taruh link di README
+videos/*.avi
+results/*_output.mp4
+results/*_output.avi
